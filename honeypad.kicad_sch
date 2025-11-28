@@ -1483,7 +1483,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1501,7 +1501,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1519,7 +1519,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1537,7 +1537,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1782,12 +1782,6 @@
 		(uuid "245b6a9e-2009-4766-ae13-a93b250a424b")
 	)
 	(junction
-		(at 142.24 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c2771fa-b603-4168-942e-f24849850e93")
-	)
-	(junction
 		(at 121.92 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1810,6 +1804,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8626e27c-116a-4eff-b8f5-5b3a9e65e58c")
+	)
+	(junction
+		(at 142.24 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90b454cd-201f-4bef-b722-f210d57cbe26")
 	)
 	(junction
 		(at 121.92 105.41)
@@ -1854,16 +1854,6 @@
 			(type default)
 		)
 		(uuid "0eede91b-e9d6-4891-a989-a1f34e3a1d43")
-	)
-	(wire
-		(pts
-			(xy 151.13 97.79) (xy 151.13 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13a0abb0-6d2b-4408-87fa-62013fb21264")
 	)
 	(wire
 		(pts
@@ -1947,6 +1937,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 96.52) (xy 151.13 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30cad2fb-80d2-444a-bceb-0619b3dbc7dd")
+	)
+	(wire
+		(pts
 			(xy 134.62 127) (xy 146.05 127)
 		)
 		(stroke
@@ -2017,23 +2017,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 80.01) (xy 156.21 82.55)
+			(xy 156.21 78.74) (xy 156.21 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6442a47f-00a5-46ea-9d40-cdc501482dfd")
-	)
-	(wire
-		(pts
-			(xy 142.24 105.41) (xy 156.21 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7545a9e9-60b0-447d-bcf6-1f97b12f2995")
 	)
 	(wire
 		(pts
@@ -2057,7 +2047,17 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 69.85) (xy 153.67 69.85)
+			(xy 156.21 96.52) (xy 156.21 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "804ce5f6-0e0b-4b11-926b-d189ca0fb212")
+	)
+	(wire
+		(pts
+			(xy 161.29 68.58) (xy 153.67 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2167,6 +2167,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 105.41) (xy 151.13 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0a599b6-d9f1-45a1-b0c3-48250be7cd8b")
+	)
+	(wire
+		(pts
 			(xy 175.26 134.62) (xy 177.8 134.62)
 		)
 		(stroke
@@ -2187,7 +2197,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 80.01) (xy 151.13 82.55)
+			(xy 151.13 78.74) (xy 151.13 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2247,7 +2257,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 72.39) (xy 161.29 69.85)
+			(xy 161.29 71.12) (xy 161.29 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2277,7 +2287,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 69.85) (xy 153.67 82.55)
+			(xy 153.67 68.58) (xy 153.67 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2511,7 +2521,7 @@
 	)
 	(global_label "EC11A"
 		(shape input)
-		(at 156.21 80.01 90)
+		(at 156.21 78.74 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2521,7 +2531,7 @@
 		)
 		(uuid "5cdfe2e7-4fac-4777-84f8-30816e6923ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.21 71.0982 90)
+			(at 156.21 69.8282 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2621,7 +2631,7 @@
 	)
 	(global_label "EC11B"
 		(shape input)
-		(at 151.13 80.01 90)
+		(at 151.13 78.74 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2631,7 +2641,7 @@
 		)
 		(uuid "88c912d5-2a97-4527-aa93-ddc7cffee2de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 70.9168 90)
+			(at 151.13 69.6468 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2731,7 +2741,7 @@
 	)
 	(global_label "col 3"
 		(shape input)
-		(at 151.13 110.49 270)
+		(at 156.21 110.49 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2741,7 +2751,7 @@
 		)
 		(uuid "be7594cd-afc8-4fc9-b532-c86d8e38c8d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 118.5551 90)
+			(at 156.21 118.5551 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2974,7 +2984,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 161.29 72.39 0)
+		(at 161.29 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2982,7 +2992,7 @@
 		(dnp no)
 		(uuid "128d3268-636d-4320-8bf9-f8194e176925")
 		(property "Reference" "#PWR01"
-			(at 161.29 78.74 0)
+			(at 161.29 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2991,7 +3001,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 161.29 77.47 0)
+			(at 161.29 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2999,7 +3009,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 72.39 0)
+			(at 161.29 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3008,7 +3018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 72.39 0)
+			(at 161.29 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3017,7 +3027,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 161.29 72.39 0)
+			(at 161.29 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3063,7 +3073,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 129.54 95.25 0)
 			(effects
 				(font
@@ -3131,7 +3141,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 139.7 95.25 0)
 			(effects
 				(font
@@ -3201,7 +3211,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 142.24 85.09 0)
 			(effects
 				(font
@@ -3287,7 +3297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 119.38 95.25 0)
 			(effects
 				(font
@@ -3357,7 +3367,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 121.92 101.6 0)
 			(effects
 				(font
@@ -3443,7 +3453,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 139.7 78.74 0)
 			(effects
 				(font
@@ -3579,7 +3589,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 142.24 101.6 0)
 			(effects
 				(font
@@ -3856,7 +3866,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 129.54 78.74 0)
 			(effects
 				(font
@@ -3975,85 +3985,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:RotaryEncoder_Switch")
-		(at 153.67 90.17 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b736999e-6974-4789-95b0-6da72697d39f")
-		(property "Reference" "SW7"
-			(at 160.02 88.8999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RotaryEncoder_Switch"
-			(at 160.02 91.4399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Rotary_Encoder_EC11:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
-			(at 157.734 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.274 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 153.67 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "S1"
-			(uuid "8a1e5adf-ffcf-4867-8a00-2d36bfcea298")
-		)
-		(pin "B"
-			(uuid "84136f06-a501-4e9f-8ae6-9aeb403dc2c2")
-		)
-		(pin "C"
-			(uuid "096228b6-f474-4160-845c-da70743e8ccb")
-		)
-		(pin "S2"
-			(uuid "074c8021-eb99-40f8-a018-6f0de00148c2")
-		)
-		(pin "A"
-			(uuid "1e43c804-696e-4919-a425-08d0e079ec9b")
-		)
-		(instances
-			(project ""
-				(path "/dcf6b51e-0d14-42ac-ac65-ea0ce16bd22a"
-					(reference "SW7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "oled:OLED_Display")
 		(at 195.58 90.17 0)
 		(unit 1)
@@ -4062,7 +3993,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b9698f41-1bd9-46ee-98c7-5b44d9be5d68")
+		(uuid "b1c98bcf-17ac-48a3-98e1-0f3c2787f870")
 		(property "Reference" "J1"
 			(at 208.28 82.6741 0)
 			(effects
@@ -4108,22 +4039,100 @@
 				(hide yes)
 			)
 		)
-		(pin "3"
-			(uuid "8a50af55-f69c-410e-8574-6e82a49299d7")
-		)
-		(pin "4"
-			(uuid "66bf0c51-d956-439a-a633-a1bd33cdce3d")
-		)
 		(pin "1"
-			(uuid "868c2e57-4a92-4485-8df6-e110e6577ac3")
+			(uuid "4f80886b-24f9-4c8b-8237-e9eadb2dd2f5")
 		)
 		(pin "2"
-			(uuid "3b40f37e-33fb-44ee-a6f4-b1d7dbd3e933")
+			(uuid "b4d3e049-9646-41db-a49b-aa730931595f")
+		)
+		(pin "4"
+			(uuid "7b3b95b7-25f7-477e-8682-c97f5a0f0a3e")
+		)
+		(pin "3"
+			(uuid "c7edf15c-e01f-440f-938d-9ab6bf4318e0")
 		)
 		(instances
 			(project ""
 				(path "/dcf6b51e-0d14-42ac-ac65-ea0ce16bd22a"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:RotaryEncoder_Switch")
+		(at 153.67 88.9 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b736999e-6974-4789-95b0-6da72697d39f")
+		(property "Reference" "SW7"
+			(at 160.02 87.6299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 160.02 90.1699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+			(at 157.734 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 160.274 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 153.67 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "S1"
+			(uuid "8a1e5adf-ffcf-4867-8a00-2d36bfcea298")
+		)
+		(pin "B"
+			(uuid "84136f06-a501-4e9f-8ae6-9aeb403dc2c2")
+		)
+		(pin "C"
+			(uuid "096228b6-f474-4160-845c-da70743e8ccb")
+		)
+		(pin "S2"
+			(uuid "074c8021-eb99-40f8-a018-6f0de00148c2")
+		)
+		(pin "A"
+			(uuid "1e43c804-696e-4919-a425-08d0e079ec9b")
+		)
+		(instances
+			(project ""
+				(path "/dcf6b51e-0d14-42ac-ac65-ea0ce16bd22a"
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -4198,7 +4207,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 156.21 101.6 90)
+		(at 151.13 101.6 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4207,7 +4216,7 @@
 		(fields_autoplaced yes)
 		(uuid "d56d9c77-09af-42ef-b30d-d69491faf78b")
 		(property "Reference" "D7"
-			(at 158.75 100.3299 90)
+			(at 153.67 100.3299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4216,7 +4225,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 158.75 102.8699 90)
+			(at 153.67 102.8699 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4224,8 +4233,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 156.21 101.6 0)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 151.13 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4234,7 +4243,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 156.21 101.6 0)
+			(at 151.13 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4243,7 +4252,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 156.21 101.6 0)
+			(at 151.13 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4252,7 +4261,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 156.21 101.6 0)
+			(at 151.13 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4261,7 +4270,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 156.21 101.6 0)
+			(at 151.13 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4312,7 +4321,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 121.92 85.09 0)
 			(effects
 				(font
@@ -4466,7 +4475,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 132.08 85.09 0)
 			(effects
 				(font
@@ -4552,7 +4561,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "MX_Solderable:MX-Solderable-1U"
 			(at 119.38 78.74 0)
 			(effects
 				(font
@@ -4622,7 +4631,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 132.08 101.6 0)
 			(effects
 				(font
